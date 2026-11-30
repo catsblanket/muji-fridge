@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T18:44:52+09:00",
+  "updated_at": "2026-11-30T18:44:58+09:00",
   "items": [
     {
       "id": "itm-20261129-001",
@@ -406,10 +406,10 @@
       "rune": "g3trehmi7s",
       "charm": "g5irb4f1bz"
     },
-    "stageKills": 474,
+    "stageKills": 475,
     "boss_kills": 46,
-    "goldDelta": -165,
-    "buffUsedSec": 60,
+    "goldDelta": -157,
+    "buffUsedSec": 62,
     "bonusXp": 0,
     "kills": {
       "mon-0": 15,
@@ -419,7 +419,7 @@
       "mon-4": 15,
       "mon-5": 15,
       "mon-6": 15,
-      "mon-7": 14,
+      "mon-7": 15,
       "mon-8": 14,
       "boss-0": 5,
       "mon-9": 14,
