@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T18:47:27+09:00",
+  "updated_at": "2026-11-30T18:47:31+09:00",
   "items": [
     {
       "id": "itm-20261129-001",
@@ -371,19 +371,6 @@
         }
       },
       {
-        "uid": "gkyb6g4erc",
-        "id": "grkyb6gzf1f",
-        "rarity": "rare",
-        "slot": "subWeapon",
-        "name": "정밀 주방 타이머",
-        "emoji": "⏱️",
-        "stats": {
-          "spd": 3,
-          "pen": 2,
-          "critRate": 2
-        }
-      },
-      {
         "uid": "gkyb6gv1cv",
         "id": "grkyb6gbs61",
         "rarity": "rare",
@@ -394,74 +381,6 @@
           "atk": 3,
           "spd": 2,
           "critRate": 3
-        }
-      },
-      {
-        "uid": "g33cla9tdy",
-        "id": "gc33clau5ou",
-        "rarity": "common",
-        "slot": "necklace",
-        "name": "낡은 수은 온도계",
-        "emoji": "🌡️",
-        "stats": {
-          "critDmg": 4
-        }
-      },
-      {
-        "uid": "g33clawzaq",
-        "id": "gc33clasazy",
-        "rarity": "common",
-        "slot": "charm",
-        "name": "다 쓴 녹차 티백",
-        "emoji": "🍵",
-        "stats": {
-          "atk": 2
-        }
-      },
-      {
-        "uid": "g33clac226",
-        "id": "gr33claoyyr",
-        "rarity": "rare",
-        "slot": "rune",
-        "name": "방수 라벨 프린터 문양",
-        "emoji": "🖨️",
-        "stats": {
-          "spd": 2,
-          "critRate": 3,
-          "critDmg": 2
-        }
-      },
-      {
-        "uid": "g33claeorj",
-        "id": "gc33clal5fi",
-        "rarity": "common",
-        "slot": "necklace",
-        "name": "배달 전단지 자석",
-        "emoji": "🧲",
-        "stats": {
-          "critDmg": 2
-        }
-      },
-      {
-        "uid": "g33claheda",
-        "id": "gc33claxzol",
-        "rarity": "common",
-        "slot": "necklace",
-        "name": "낡은 수은 온도계",
-        "emoji": "🌡️",
-        "stats": {
-          "spd": 4
-        }
-      },
-      {
-        "uid": "g33clai3bh",
-        "id": "gc33clam8qd",
-        "rarity": "common",
-        "slot": "mainWeapon",
-        "name": "무딘 과도",
-        "emoji": "🔪",
-        "stats": {
-          "pen": 3
         }
       },
       {
@@ -489,8 +408,8 @@
     },
     "stageKills": 499,
     "boss_kills": 48,
-    "goldDelta": -265,
-    "buffUsedSec": 211,
+    "goldDelta": -216,
+    "buffUsedSec": 215,
     "bonusXp": 0,
     "kills": {
       "mon-0": 15,
