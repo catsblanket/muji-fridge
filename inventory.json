@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T18:53:43+09:00",
+  "updated_at": "2026-11-30T18:53:55+09:00",
   "items": [
     {
       "id": "itm-20261129-001",
@@ -390,7 +390,87 @@
         "slot": "charm",
         "name": "할머니의 김치냉장고 보증서",
         "emoji": "📜",
-        "stats": {}
+        "stats": {},
+        "plus": 1
+      },
+      {
+        "uid": "g3c87c9v9s",
+        "id": "gc3c87cnn0q",
+        "rarity": "common",
+        "slot": "necklace",
+        "name": "배달 전단지 자석",
+        "emoji": "🧲",
+        "stats": {
+          "critDmg": 3
+        }
+      },
+      {
+        "uid": "g3c87deh60",
+        "id": "gc3c87d6eu7",
+        "rarity": "common",
+        "slot": "subWeapon",
+        "name": "녹슨 후추통",
+        "emoji": "🧂",
+        "stats": {
+          "atk": 3
+        }
+      },
+      {
+        "uid": "g3c87dg15q",
+        "id": "gr3c87dkunn",
+        "rarity": "rare",
+        "slot": "mainWeapon",
+        "name": "고탄소 스텐 가위",
+        "emoji": "✂️",
+        "stats": {
+          "atk": 2,
+          "spd": 3,
+          "pen": 2
+        }
+      },
+      {
+        "uid": "g3c87dfqly",
+        "id": "gc3c87d2k6u",
+        "rarity": "common",
+        "slot": "charm",
+        "name": "다 쓴 녹차 티백",
+        "emoji": "🍵",
+        "stats": {
+          "atk": 2
+        }
+      },
+      {
+        "uid": "g3c87d543n",
+        "id": "gc3c87dpq8m",
+        "rarity": "common",
+        "slot": "hat",
+        "name": "일회용 위생모",
+        "emoji": "🧢",
+        "stats": {
+          "spd": 4
+        }
+      },
+      {
+        "uid": "g3c87deebq",
+        "id": "gc3c87dpj04",
+        "rarity": "common",
+        "slot": "ring",
+        "name": "노란 고무줄",
+        "emoji": "🟡",
+        "stats": {
+          "critRate": 3
+        }
+      },
+      {
+        "uid": "g3c87dy4tl",
+        "id": "gc3c87dh2ii",
+        "rarity": "common",
+        "slot": "subWeapon",
+        "name": "미니 계량컵",
+        "emoji": "🥛",
+        "stats": {
+          "atk": 2
+        }
       }
     ],
     "equipped": {
@@ -404,7 +484,7 @@
     },
     "stageKills": 580,
     "boss_kills": 57,
-    "goldDelta": 92,
+    "goldDelta": -344,
     "buffUsedSec": 360,
     "bonusXp": 0,
     "kills": {
