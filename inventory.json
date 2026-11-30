@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T00:50:50+09:00",
+  "updated_at": "2026-11-30T18:43:10+09:00",
   "items": [
     {
       "id": "itm-20261129-001",
@@ -147,12 +147,13 @@
       "expiry_date": "2026-12-03",
       "expiry_estimated": true,
       "tip": "씻어 물기를 뺀 뒤 키친타올과 함께 지퍼백에 넣어 냉장 보관하세요. 금방 상하니 2~3일 안에 드세요.",
-      "status": "active",
+      "status": "consumed",
       "price": 990,
       "product_group": "숙주나물",
       "unit_type": "g",
       "unit_amount": 300,
-      "emoji": "🌱"
+      "emoji": "🌱",
+      "consumed_at": "2026-11-30"
     },
     {
       "id": "itm-20261129-010",
