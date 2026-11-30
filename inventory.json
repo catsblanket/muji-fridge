@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T18:44:16+09:00",
+  "updated_at": "2026-11-30T18:44:27+09:00",
   "items": [
     {
       "id": "itm-20261129-001",
@@ -395,6 +395,104 @@
           "spd": 2,
           "critRate": 3
         }
+      },
+      {
+        "uid": "g301hwwzer",
+        "id": "gc301hw4pvu",
+        "rarity": "common",
+        "slot": "hat",
+        "name": "찌그러진 양은냄비 뚜껑",
+        "emoji": "🍲",
+        "stats": {
+          "spd": 3
+        }
+      },
+      {
+        "uid": "g301hwhsa9",
+        "id": "gr301hwna7o",
+        "rarity": "rare",
+        "slot": "ring",
+        "name": "티타늄 밀봉 클립",
+        "emoji": "🔗",
+        "stats": {
+          "atk": 2,
+          "spd": 3,
+          "pen": 2
+        }
+      },
+      {
+        "uid": "g301hw28xb",
+        "id": "gr301hwgsj9",
+        "rarity": "rare",
+        "slot": "mainWeapon",
+        "name": "단조 중식도",
+        "emoji": "🔪",
+        "stats": {
+          "atk": 3,
+          "critRate": 3,
+          "critDmg": 2
+        }
+      },
+      {
+        "uid": "g301hw3vec",
+        "id": "gr301hwso8m",
+        "rarity": "rare",
+        "slot": "rune",
+        "name": "방수 라벨 프린터 문양",
+        "emoji": "🖨️",
+        "stats": {
+          "atk": 2,
+          "spd": 3,
+          "critDmg": 2
+        }
+      },
+      {
+        "uid": "g301hxha2l",
+        "id": "gc301hx895r",
+        "rarity": "common",
+        "slot": "mainWeapon",
+        "name": "무딘 과도",
+        "emoji": "🔪",
+        "stats": {
+          "spd": 2
+        }
+      },
+      {
+        "uid": "g301hxkz6r",
+        "id": "gr301hx1aga",
+        "rarity": "rare",
+        "slot": "hat",
+        "name": "방열 실리콘 헬멧",
+        "emoji": "⛑️",
+        "stats": {
+          "spd": 2,
+          "critRate": 3,
+          "critDmg": 2
+        }
+      },
+      {
+        "uid": "g301hxu0lc",
+        "id": "gc301hxse4e",
+        "rarity": "common",
+        "slot": "rune",
+        "name": "30% 할인 딱지",
+        "emoji": "🏷️",
+        "stats": {
+          "critDmg": 4
+        }
+      },
+      {
+        "uid": "g301hxk43s",
+        "id": "gr301hxpa3g",
+        "rarity": "rare",
+        "slot": "subWeapon",
+        "name": "정밀 주방 타이머",
+        "emoji": "⏱️",
+        "stats": {
+          "atk": 3,
+          "spd": 3,
+          "critRate": 2
+        }
       }
     ],
     "equipped": {
@@ -408,7 +506,7 @@
     },
     "stageKills": 471,
     "boss_kills": 46,
-    "goldDelta": 559,
+    "goldDelta": 128,
     "buffUsedSec": 60,
     "bonusXp": 0,
     "kills": {
