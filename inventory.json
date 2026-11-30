@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T18:44:27+09:00",
+  "updated_at": "2026-11-30T18:44:29+09:00",
   "items": [
     {
       "id": "itm-20261129-001",
@@ -493,6 +493,78 @@
           "spd": 3,
           "critRate": 2
         }
+      },
+      {
+        "uid": "g303h90ayj",
+        "id": "gc303h944tf",
+        "rarity": "common",
+        "slot": "necklace",
+        "name": "배달 전단지 자석",
+        "emoji": "🧲",
+        "stats": {
+          "pen": 2
+        }
+      },
+      {
+        "uid": "g303h91ik6",
+        "id": "gc303h9axps",
+        "rarity": "common",
+        "slot": "mainWeapon",
+        "name": "무딘 과도",
+        "emoji": "🔪",
+        "stats": {
+          "spd": 4
+        }
+      },
+      {
+        "uid": "g303h90tmb",
+        "id": "gr303h92hy7",
+        "rarity": "rare",
+        "slot": "necklace",
+        "name": "네오디뮴 메모 자석",
+        "emoji": "🧲",
+        "stats": {
+          "spd": 3,
+          "pen": 3,
+          "critRate": 2
+        }
+      },
+      {
+        "uid": "g303h98s0j",
+        "id": "gr303h9gus8",
+        "rarity": "rare",
+        "slot": "rune",
+        "name": "방수 라벨 프린터 문양",
+        "emoji": "🖨️",
+        "stats": {
+          "atk": 3,
+          "spd": 3,
+          "pen": 2
+        }
+      },
+      {
+        "uid": "g303h9l0fu",
+        "id": "gr303h9nkdr",
+        "rarity": "rare",
+        "slot": "rune",
+        "name": "방수 라벨 프린터 문양",
+        "emoji": "🖨️",
+        "stats": {
+          "spd": 2,
+          "critRate": 3,
+          "critDmg": 3
+        }
+      },
+      {
+        "uid": "g303h931q3",
+        "id": "gc303h9sftr",
+        "rarity": "common",
+        "slot": "rune",
+        "name": "흐릿한 네임펜 라벨",
+        "emoji": "🖊️",
+        "stats": {
+          "atk": 3
+        }
       }
     ],
     "equipped": {
@@ -506,7 +578,7 @@
     },
     "stageKills": 471,
     "boss_kills": 46,
-    "goldDelta": 128,
+    "goldDelta": 32,
     "buffUsedSec": 60,
     "bonusXp": 0,
     "kills": {
