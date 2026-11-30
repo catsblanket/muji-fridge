@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T18:43:10+09:00",
+  "updated_at": "2026-11-30T18:43:35+09:00",
   "items": [
     {
       "id": "itm-20261129-001",
@@ -11,12 +11,13 @@
       "expiry_date": "2026-12-06",
       "expiry_estimated": true,
       "tip": "물기가 닿으면 금방 무르니 밑동을 잘라 키친타올로 감싸 냉장 보관하고 3~4일 안에 드세요.",
-      "status": "active",
+      "status": "consumed",
       "price": 880,
       "product_group": "팽이버섯",
       "unit_type": "g",
       "unit_amount": 150,
-      "emoji": "🍄"
+      "emoji": "🍄",
+      "consumed_at": "2026-11-30"
     },
     {
       "id": "itm-20261129-002",
