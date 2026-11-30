@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T18:50:19+09:00",
+  "updated_at": "2026-11-30T18:50:21+09:00",
   "items": [
     {
       "id": "itm-20261129-001",
@@ -407,8 +407,8 @@
       "charm": "g5irb4f1bz"
     },
     "stageKills": 568,
-    "boss_kills": 54,
-    "goldDelta": 427,
+    "boss_kills": 55,
+    "goldDelta": 488,
     "buffUsedSec": 360,
     "bonusXp": 0,
     "kills": {
@@ -447,7 +447,7 @@
       "mon-29": 16,
       "boss-3": 6,
       "boss-4": 6,
-      "boss-5": 4,
+      "boss-5": 5,
       "boss-6": 5,
       "boss-7": 5,
       "boss-8": 5,
