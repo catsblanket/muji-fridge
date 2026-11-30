@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T18:51:26+09:00",
+  "updated_at": "2026-11-30T18:51:33+09:00",
   "items": [
     {
       "id": "itm-20261129-001",
@@ -327,19 +327,6 @@
         "stats": {}
       },
       {
-        "uid": "g5irb4f1bz",
-        "id": "gr5irb4z61u",
-        "rarity": "rare",
-        "slot": "charm",
-        "name": "활성탄 탈취 부적",
-        "emoji": "🧿",
-        "stats": {
-          "atk": 2,
-          "spd": 3,
-          "pen": 3
-        }
-      },
-      {
         "uid": "g6jjqnwebi",
         "id": "u-mainWeapon-1",
         "rarity": "unique",
@@ -397,19 +384,6 @@
         }
       },
       {
-        "uid": "g3762eao2m",
-        "id": "gr3762ea7fk",
-        "rarity": "rare",
-        "slot": "hat",
-        "name": "이중 유리 찜기 뚜껑",
-        "emoji": "🍲",
-        "stats": {
-          "spd": 2,
-          "critRate": 2,
-          "critDmg": 3
-        }
-      },
-      {
         "uid": "g3762esrh5",
         "id": "u-charm-20",
         "rarity": "unique",
@@ -417,43 +391,6 @@
         "name": "할머니의 김치냉장고 보증서",
         "emoji": "📜",
         "stats": {}
-      },
-      {
-        "uid": "g3762ergpj",
-        "id": "gc3762e4txe",
-        "rarity": "common",
-        "slot": "mainWeapon",
-        "name": "플라스틱 주걱",
-        "emoji": "🥄",
-        "stats": {
-          "atk": 2
-        }
-      },
-      {
-        "uid": "g3762eru3u",
-        "id": "gr3762exnzw",
-        "rarity": "rare",
-        "slot": "rune",
-        "name": "HACCP 인증 각인",
-        "emoji": "✅",
-        "stats": {
-          "spd": 2,
-          "critRate": 2,
-          "critDmg": 3
-        }
-      },
-      {
-        "uid": "g3762ea5sm",
-        "id": "gr3762ejadt",
-        "rarity": "rare",
-        "slot": "charm",
-        "name": "고순도 베이킹소다 주머니",
-        "emoji": "🧂",
-        "stats": {
-          "spd": 3,
-          "pen": 3,
-          "critDmg": 2
-        }
       }
     ],
     "equipped": {
@@ -467,7 +404,7 @@
     },
     "stageKills": 570,
     "boss_kills": 56,
-    "goldDelta": 588,
+    "goldDelta": 641,
     "buffUsedSec": 360,
     "bonusXp": 0,
     "kills": {
