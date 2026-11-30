@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T18:47:18+09:00",
+  "updated_at": "2026-11-30T18:47:24+09:00",
   "items": [
     {
       "id": "itm-20261129-001",
@@ -480,7 +480,7 @@
     ],
     "equipped": {
       "mainWeapon": "gqn21ddj3o",
-      "subWeapon": "gkyb6g4erc",
+      "subWeapon": "g33cla86x9",
       "hat": "gs5gotmaa2",
       "necklace": "gkyb6gv1cv",
       "ring": "gkrvk7drbm",
@@ -490,7 +490,7 @@
     "stageKills": 499,
     "boss_kills": 48,
     "goldDelta": -265,
-    "buffUsedSec": 202,
+    "buffUsedSec": 209,
     "bonusXp": 0,
     "kills": {
       "mon-0": 15,
