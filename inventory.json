@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T18:50:47+09:00",
+  "updated_at": "2026-11-30T18:50:49+09:00",
   "items": [
     {
       "id": "itm-20261129-001",
@@ -467,7 +467,7 @@
     },
     "stageKills": 569,
     "boss_kills": 55,
-    "goldDelta": 518,
+    "goldDelta": 519,
     "buffUsedSec": 360,
     "bonusXp": 0,
     "kills": {
